@@ -139,6 +139,10 @@ The full TrustDerm-BD dataset is not publicly downloadable. Researchers may requ
 
 Access is subject to research purpose, institutional affiliation, ethics status, contributor permissions, and agreement to a data-use policy. See [DATA_ACCESS.md](DATA_ACCESS.md).
 
+## Project Page
+
+A polished one-page project site is available at [docs/index.html](docs/index.html). After pushing to GitHub, enable GitHub Pages from the `docs/` folder to publish it as a public project page.
+
 ## License
 
 The code in this repository is released under the MIT License.
