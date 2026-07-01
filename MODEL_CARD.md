@@ -1,8 +1,8 @@
-# Model Card: TrustDerm-BD Baselines
+# Model Card: DermaBD-7 Baselines
 
 ## Project
 
-TrustDerm-BD: Bangladesh-Centric Skin Disease Classification Benchmark
+DermaBD-7: Bangladesh-Centric Skin Disease Classification Benchmark
 
 ## Models
 

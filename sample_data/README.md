@@ -1,6 +1,6 @@
 # Sample Data
 
-The full TrustDerm-BD dataset is not included in this repository due to medical data governance and redistribution constraints.
+The full DermaBD-7 dataset is not included in this repository due to medical data governance and redistribution constraints.
 
 Only add sample images here if they are:
 

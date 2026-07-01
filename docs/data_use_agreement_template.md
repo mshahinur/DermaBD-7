@@ -1,4 +1,4 @@
-# TrustDerm-BD Data Use Agreement Template
+# DermaBD-7 Data Use Agreement Template
 
 This template is provided for future restricted dataset sharing. It is not legal advice.
 
@@ -14,7 +14,7 @@ Project title:
 
 ## Permitted Use
 
-The recipient may use the TrustDerm-BD dataset only for non-commercial academic research related to medical image classification, trustworthy AI, benchmarking, or related scientific study.
+The recipient may use the DermaBD-7 dataset only for non-commercial academic research related to medical image classification, trustworthy AI, benchmarking, or related scientific study.
 
 ## Restrictions
 
@@ -32,7 +32,7 @@ The recipient agrees to store the dataset securely and restrict access to author
 
 ## Citation
 
-The recipient agrees to cite the associated paper and the TrustDerm-BD repository in publications or presentations that use the dataset.
+The recipient agrees to cite the associated paper and the DermaBD-7 repository in publications or presentations that use the dataset.
 
 ## Termination
 

@@ -1,12 +1,12 @@
-# Dataset Card: TrustDerm-BD
+# Dataset Card: DermaBD-7
 
 ## Dataset Name
 
-TrustDerm-BD
+DermaBD-7
 
 ## Description
 
-TrustDerm-BD is a Bangladesh-centric skin disease image dataset developed for automated skin disease classification research. The dataset was used in the study **Enhanced Skin Disease Classification: Evaluating Deep Learning Models on a Customized Dataset and a Hybrid Model Approach**.
+DermaBD-7 is a Bangladesh-centric skin disease image dataset developed for automated skin disease classification research. The dataset was used in the study **Enhanced Skin Disease Classification: Evaluating Deep Learning Models on a Customized Dataset and a Hybrid Model Approach**.
 
 ## Dataset Size
 

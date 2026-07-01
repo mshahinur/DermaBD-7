@@ -1,6 +1,6 @@
 # Dataset Access Policy
 
-The full TrustDerm-BD dataset is not publicly released because it contains clinical/patient-contributed medical images and mixed-source data.
+The full DermaBD-7 dataset is not publicly released because it contains clinical/patient-contributed medical images and mixed-source data.
 
 Researchers may request access for non-commercial academic research by contacting:
 

@@ -1,4 +1,4 @@
-# TrustDerm-BD
+# DermaBD-7
 
 ### Bangladesh-Centric Skin Disease Classification Benchmark
 
@@ -6,13 +6,13 @@ Official research artifact for the paper:
 
 **Enhanced Skin Disease Classification: Evaluating Deep Learning Models on a Customized Dataset and a Hybrid Model Approach**
 
-TrustDerm-BD documents a custom skin disease classification benchmark built around a 4,190-image dataset covering seven skin condition categories. The project includes reproducible baseline pipelines for ResNet-18, MobileNetV2, and a hybrid MobileNetV2 + XGBoost classifier.
+DermaBD-7 documents a custom skin disease classification benchmark built around a 4,190-image dataset covering seven skin condition categories. The project includes reproducible baseline pipelines for ResNet-18, MobileNetV2, and a hybrid MobileNetV2 + XGBoost classifier.
 
 > **Medical disclaimer:** This repository is for academic research only. It is not a medical device and must not be used for clinical diagnosis, triage, or treatment decisions.
 
 ## Dataset Summary
 
-The TrustDerm-BD dataset contains 4,190 images across seven classes:
+The DermaBD-7 dataset contains 4,190 images across seven classes:
 
 - Athlete's Foot
 - Chickenpox
@@ -42,28 +42,29 @@ The paper reports that the hybrid MobileNetV2 + XGBoost approach achieved the st
 ## Repository Structure
 
 ```text
-trustderm-bd/
-├── README.md
-├── LICENSE
-├── DATA_ACCESS.md
-├── DATASET_CARD.md
-├── MODEL_CARD.md
-├── CITATION.cff
-├── requirements.txt
-├── src/
-│   ├── common.py
-│   ├── train_resnet18_feature_classifier.py
-│   ├── train_mobilenetv2.py
-│   ├── train_hybrid_mobilenet_xgboost.py
-│   └── evaluate_predictions.py
-├── notebooks/
-│   └── README.md
-├── results/
-│   └── README.md
-├── docs/
-│   └── paper_summary.md
-└── sample_data/
-    └── README.md
+dermabd-7/
++-- README.md
++-- LICENSE
++-- DATA_ACCESS.md
++-- DATASET_CARD.md
++-- MODEL_CARD.md
++-- CITATION.cff
++-- requirements.txt
++-- src/
+|   +-- common.py
+|   +-- train_resnet18_feature_classifier.py
+|   +-- train_mobilenetv2.py
+|   +-- train_hybrid_mobilenet_xgboost.py
+|   +-- evaluate_predictions.py
++-- notebooks/
+|   +-- README.md
++-- results/
+|   +-- README.md
++-- docs/
+|   +-- index.html
+|   +-- paper_summary.md
++-- sample_data/
+    +-- README.md
 ```
 
 ## Expected Dataset Layout
@@ -72,22 +73,22 @@ After receiving dataset access, place the dataset outside the repository and pas
 
 ```text
 dataset/
-├── Training/
-│   ├── Athletes Foot/
-│   ├── Chickenpox/
-│   ├── Healthy Skin/
-│   ├── Melanoma/
-│   ├── Nail Fungus/
-│   ├── Other Diseases/
-│   └── Ringworm/
-└── Testing/
-    ├── Athletes Foot/
-    ├── Chickenpox/
-    ├── Healthy Skin/
-    ├── Melanoma/
-    ├── Nail Fungus/
-    ├── Other Diseases/
-    └── Ringworm/
++-- Training/
+|   +-- Athletes Foot/
+|   +-- Chickenpox/
+|   +-- Healthy Skin/
+|   +-- Melanoma/
+|   +-- Nail Fungus/
+|   +-- Other Diseases/
+|   +-- Ringworm/
++-- Testing/
+    +-- Athletes Foot/
+    +-- Chickenpox/
+    +-- Healthy Skin/
+    +-- Melanoma/
+    +-- Nail Fungus/
+    +-- Other Diseases/
+    +-- Ringworm/
 ```
 
 Do not commit the dataset to GitHub.
@@ -95,8 +96,8 @@ Do not commit the dataset to GitHub.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/trustderm-bd.git
-cd trustderm-bd
+git clone https://github.com/<your-username>/dermabd-7.git
+cd dermabd-7
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -133,7 +134,7 @@ python src/train_hybrid_mobilenet_xgboost.py \
 
 ## Dataset Access
 
-The full TrustDerm-BD dataset is not publicly downloadable. Researchers may request access for non-commercial academic use by contacting:
+The full DermaBD-7 dataset is not publicly downloadable. Researchers may request access for non-commercial academic use by contacting:
 
 **shahinur.rahman.ch@gmail.com**
 
