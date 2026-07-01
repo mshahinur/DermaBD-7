@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Outputs
+outputs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+# Data - do not commit clinical images
+data/
+dataset/
+datasets/
+Training/
+Testing/
+sample_data/*
+!sample_data/README.md
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

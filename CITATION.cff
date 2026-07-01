@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "TrustDerm-BD: Bangladesh-Centric Skin Disease Classification Benchmark"
+message: "If you use this repository, please cite the associated paper and this research artifact."
+type: software
+authors:
+  - family-names: "Chowdhury"
+    given-names: "Md. Shahinur Rahman"
+repository-code: "https://github.com/mshahinur/trustderm-bd"
+url: "https://mshahinur.github.io/"
+date-released: "2026-07-01"
+license: "MIT"
+preferred-citation:
+  type: conference-paper
+  title: "Enhanced Skin Disease Classification: Evaluating Deep Learning Models on a Customized Dataset and a Hybrid Model Approach"
+  authors:
+    - family-names: "Reza"
+      given-names: "Md Rezaul Karim"
+    - family-names: "Rufsun"
+      given-names: "Shoaib"
+    - family-names: "Chowdhury"
+      given-names: "M.S.R."
+    - family-names: "Nokshi"
+      given-names: "Mehjabeen"
+    - family-names: "Jumana"
+      given-names: "Marzuka Ahmed"
+  conference:
+    name: "7th International Conference on Electrical Information and Communication Technology (EICT)"
+  year: 2025
